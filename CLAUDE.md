@@ -71,9 +71,11 @@ few data files they read. There is no shared library and no build step; scripts
 do not import each other. Treat each as its own project.
 
 The larger ones worth knowing: `vm` (disposable Ubuntu VMs over multipass, with
-`vm-test` and `vm-cloud-init/`), `worklog` and `timesheet-sheet` (evidence
-harvesting for timesheet reconstruction), `init_python_project`, and
-`git-show-branches`.
+`vm-test` and `vm-cloud-init/`), `init_python_project`, and `git-show-branches`.
+
+This repo is PUBLIC. Scripts that name clients, hosts or private paths belong in
+`~/core-personal-files/bin` (private, also on PATH): `worklog`, `timesheet-sheet` and
+`riverside` moved or went there on 2026-12-06.
 
 ## Conventions & Patterns
 

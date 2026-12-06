@@ -1,6 +1,0 @@
-#!/bin/sh
-# Copyright 2018 David Goldfarb
-# May be copied by anyone, for any purpose
-
-cd ~/OpenVPN/Linux/Basis_VPN/
-sudo openvpn --config Basis.ovpn
